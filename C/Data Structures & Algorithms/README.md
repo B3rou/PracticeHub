@@ -49,6 +49,11 @@ Welcome to the Data Structures and Algorithms section of my PracticeHub. This di
   * Implementing level-order traversal via Breadth-First Search (BFS) with a FIFO Queue.
   * Implementing branch-depth traversal via recursive Depth-First Search (DFS).
 
+- 📁 **[Week 11: Adjacency Matrix, Bipartite Graphs & Dijkstra's Algorithm](./Week%2011)**
+  * Modeling undirected networks with dynamically allocated $n \times n$ Adjacency Matrices and computing vertex degrees.
+  * Verifying Bipartite graph partitioning via BFS 2-coloring (parity check) and odd-cycle detection.
+  * Implementing Dijkstra's shortest-path algorithm with step-by-step table tracking, reverse path reconstruction, and graph centrality analysis.
+
 ## Technologies & Concepts
 - **Language:** C
-- **Core Concepts:** Big-O Notation, Pointers, Dynamic Memory Management, Linear Data Structures (Singly & Doubly Linked Lists), Stacks (LIFO), Queues (FIFO), Two-Pointer Techniques, Hierarchical Data Structures (Binary Search Trees), Tree Traversals (Inorder, Preorder, Postorder), Self-Balancing Trees (AVL Trees & Rotations), Multi-Way & Color-Balanced Trees (2-3 Trees, Red-Black Trees).
+- **Core Concepts:** Big-O Notation, Pointers, Dynamic Memory Management, Linear Data Structures (Singly & Doubly Linked Lists), Stacks (LIFO), Queues (FIFO), Two-Pointer Techniques, Hierarchical Data Structures (Binary Search Trees), Tree Traversals (Inorder, Preorder, Postorder), Self-Balancing Trees (AVL Trees & Rotations), Multi-Way & Color-Balanced Trees (2-3 Trees, Red-Black Trees), Adjacency Matrices & Bipartite Graphs (2-Coloring), Dijkstra's Shortest Path Algorithm, Graph Centrality.
