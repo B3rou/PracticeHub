@@ -54,6 +54,11 @@ Welcome to the Data Structures and Algorithms section of my PracticeHub. This di
   * Verifying Bipartite graph partitioning via BFS 2-coloring (parity check) and odd-cycle detection.
   * Implementing Dijkstra's shortest-path algorithm with step-by-step table tracking, reverse path reconstruction, and graph centrality analysis.
 
+- 📁 **[Week 12: Graph Traversals (Matrix BFS/DFS) & Dijkstra Lab](./Week%2012)**
+  * Implementing array-based Queue BFS and recursive DFS over a $6 \times 6$ Adjacency Matrix.
+  * Computing single-source shortest paths on a weighted logistics network using Dijkstra's edge relaxation.
+
 ## Technologies & Concepts
 - **Language:** C
-- **Core Concepts:** Big-O Notation, Pointers, Dynamic Memory Management, Linear Data Structures (Singly & Doubly Linked Lists), Stacks (LIFO), Queues (FIFO), Two-Pointer Techniques, Hierarchical Data Structures (Binary Search Trees), Tree Traversals (Inorder, Preorder, Postorder), Self-Balancing Trees (AVL Trees & Rotations), Multi-Way & Color-Balanced Trees (2-3 Trees, Red-Black Trees), Adjacency Matrices & Bipartite Graphs (2-Coloring), Dijkstra's Shortest Path Algorithm, Graph Centrality.
+- **Core Concepts:** Big-O Notation, Pointers, Dynamic Memory Management, Linear Data Structures (Singly & Doubly Linked Lists), Stacks (LIFO), Queues (FIFO), Two-Pointer Techniques, Hierarchical Data Structures (Binary Search Trees), Tree Traversals (Inorder, Preorder, Postorder), Self-Balancing Trees (AVL Trees & Rotations), Multi-Way & Color-Balanced Trees (2-3 Trees, Red-Black Trees), Graph Representations (Adjacency Lists & Matrices), Graph Traversals (BFS & DFS), Bipartite Graphs (2-Coloring), Graph Coloring (Welch-Powell Algorithm & Chromatic Number), Shortest Path Algorithms (Dijkstra's Edge Relaxation), Graph Centrality.
+
